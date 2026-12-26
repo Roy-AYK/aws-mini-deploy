@@ -1,5 +1,7 @@
 # aws-mini-deploy
 
+> **已合併：** 呢個 repo 已併入 [Roy-AYK/document-ai-platform](https://github.com/Roy-AYK/document-ai-platform)。EC2／Compose 步驟而家喺新 repo 的 `deploy/`。
+
 把 [`ai-document-pipeline-demo`](../ai-document-pipeline-demo) 部署到 **AWS EC2**（Docker Compose：API + Postgres）的文件與腳本。
 
 - 架構：[`ARCHITECTURE.md`](./ARCHITECTURE.md)  
